@@ -1,6 +1,15 @@
 {
-  "originHash" : "42d8c7a3bd510b04da36095981399a7da8d5e1cc56509b7ac2ee796a16cfdf31",
+  "originHash" : "29fc8ffc277a6aff1cf377f1392a4e396c27899dae13635bbf1cf04a86014809",
   "pins" : [
+    {
+      "identity" : "reveal-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ittybittyapps/reveal-sdk.git",
+      "state" : {
+        "revision" : "a851d5e2ca5baf173bd34001c359aa14b8baf7c9",
+        "version" : "59.0.0"
+      }
+    },
     {
       "identity" : "swift-storybook",
       "kind" : "remoteSourceControl",

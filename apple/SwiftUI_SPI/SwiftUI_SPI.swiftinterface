@@ -1,0 +1,8 @@
+// swift-interface-format-version: 1.0
+// swift-module-flags: -enable-objc-interop -enable-library-evolution -swift-version 5 -module-name SwiftUI_SPI -module-abi-name SwiftUI
+// The ABI name binds this reconstructed declaration to SwiftUI’s exported symbol.
+@_exported import SwiftUI
+@available(iOS 27.2, *)
+extension SwiftUI.View {
+  public func _textSelectionGroup_v2() -> some SwiftUI.View
+}
